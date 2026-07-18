@@ -9,3 +9,4 @@ The repository includes:
 - `leaderboard.csv`: each student's best recorded result
 
 This project is intended to explore the relationship between student performance, repeated homework attempts, and stress.
+ 
